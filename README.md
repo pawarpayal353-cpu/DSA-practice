@@ -5,10 +5,18 @@
 </h3>
 
 ### 👋 About This Repo
-This is my **DSA Practice Repo**.  
-Right now I'm focusing on **Data Structures and Algorithms in C++**.  
-I solve problems on **LeetCode** and update this repo **daily** with new topics and practice problems.
 
+Welcome to my **DSA Practice Repo** 🚀
+
+This repository is my complete journey of learning **Data Structures and Algorithms** from scratch to interview level.
+
+Here, I practice problems topic-wise, write clean solutions in **C++**, and track my progress every single day. My main focus is not just solving problems, but understanding the **pattern, logic, and time & space complexity** behind every solution.
+
+🎯 **Goal:** Master DSA for placements and coding interviews  
+🧠 **Platform:** LeetCode  
+📅 **Updates:** Daily with new topics and problems
+
+> Code. Debug. Learn. Repeat. 🔥
 ### 📊 Progress Tracker
 
 | Topic | Status |
