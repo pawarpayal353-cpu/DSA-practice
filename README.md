@@ -28,8 +28,8 @@ I solve problems on **LeetCode** and update this repo **daily** with new topics 
 
 ### 📌 Featured Repositories
 <p align="center">
-  <a href="https://github.com/pawarpayal353-cpu/dsa-practice">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pawarpayal353-cpu&repo=dsa-practice&theme=radical" alt="DSA Practice Repo"/>
+  <a href="https://github.com/pawarpayal353-cpu/DSA-practice">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pawarpayal353-cpu&repo=DSA-practice&theme=radical" alt="DSA Practice Repo"/>
   </a>
 </p>
 
