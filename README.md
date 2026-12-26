@@ -42,22 +42,7 @@ I solve problems on **LeetCode** and update this repo **daily** with new topics 
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=pawarpayal353-cpu&theme=radical" alt="GitHub Streak"/>
 </p>
 
-### 💻 Languages Used
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pawarpayal353-cpu&layout=compact&theme=radical" alt="Top Languages"/>
-</p>
 
-### 📊 Contribution Activity Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pawarpayal353-cpu&theme=radical&hide_border=true&area=true" alt="Payal's Contribution Graph"/>
-</p>
-
-### 🛠️ Tech Stack
-<p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
 
 ### 💡 Dev Quote of the Day
 <p align="center">
