@@ -33,15 +33,6 @@ I solve problems on **LeetCode** and update this repo **daily** with new topics 
   </a>
 </p>
 
-### 📈 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pawarpayal353-cpu&show_icons=true&theme=radical" alt="GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pawarpayal353-cpu&theme=radical" alt="GitHub Streak"/>
-</p>
-
 
 
 ### 💡 Dev Quote of the Day
