@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=DSA+Practice&fontSize=45&fontColor=white&animation=twinkling" />
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=600&lines=DSA+Practice+Repo+by+Payal+Pawar;Patterns+Completed+%E2%9C%85;Arrays+in+Progress+%F0%9F%94%A5;Solving+LeetCode+Daily;Updating+Daily+with+New+Topics" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=600&lines=DSA+Practice+Repo+by+Payal+Pawar;Solving+LeetCode+Daily;Updating+Daily+with+New+Topics" />
 </h3>
 
 ### 👋 About This Repo
